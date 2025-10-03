@@ -36,6 +36,11 @@ dependencies {
 
     // Simple logger for seeing SQL statements
     implementation("org.slf4j:slf4j-simple:2.0.7")
+
+    // http4k dependencies
+    implementation("org.http4k:http4k-core:5.13.4.0")
+    implementation("org.http4k:http4k-server-jetty:5.13.4.0")
+    implementation("org.http4k:http4k-format-jackson:5.13.4.0")
 }
 
 // Apply a specific Java toolchain to ease working on different environments.

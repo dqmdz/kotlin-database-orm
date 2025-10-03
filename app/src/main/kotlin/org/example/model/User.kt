@@ -5,3 +5,13 @@ data class User(
     val name: String,
     val email: String
 )
+
+data class UserCreate(
+    val name: String,
+    val email: String
+)
+
+data class UserUpdate(
+    val name: String,
+    val email: String
+)
