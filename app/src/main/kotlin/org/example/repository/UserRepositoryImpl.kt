@@ -25,10 +25,11 @@ class UserRepositoryImpl : UserRepository {
         }
     }
 
-    override fun readAll(): List<User> {
+    override fun readAll(): ArrayList<User> {
         return transaction {
             UsersTable.selectAll()
                 .map { toUser(it) }
+                .toCollection(ArrayList())
         }
     }
 

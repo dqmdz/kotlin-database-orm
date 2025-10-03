@@ -36,6 +36,12 @@ dependencies {
 
     // Simple logger for seeing SQL statements
     implementation("org.slf4j:slf4j-simple:2.0.7")
+
+    // Javalin dependencies
+    implementation("io.javalin:javalin:6.7.0")
+
+    // Jackson for JSON
+    implementation("com.fasterxml.jackson.module:jackson-module-kotlin:2.17.1")
 }
 
 // Apply a specific Java toolchain to ease working on different environments.
